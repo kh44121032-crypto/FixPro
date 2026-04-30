@@ -19,6 +19,7 @@ import 'controllers/auth_controller.dart';
 import 'controllers/booking_controller.dart';
 import 'controllers/worker_controller.dart';
 import 'controllers/job_service_controller.dart';
+import 'package:firebase_auth/firebase_auth.dart';
 
 void main() async {
   // Ensure Flutter bindings are initialized

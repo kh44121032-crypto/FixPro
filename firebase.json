@@ -1,0 +1,37 @@
+{
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "fixpro-karwan-9e1dd",
+          "appId": "1:198159611806:android:6d44e39e03659e447fc88f",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "fixpro-karwan-9e1dd",
+          "configurations": {
+            "android": "1:198159611806:android:6d44e39e03659e447fc88f",
+            "ios": "1:198159611806:ios:9c090793e8c8b5e47fc88f",
+            "web": "1:198159611806:web:96354af1a7f7e8c57fc88f"
+          }
+        }
+      }
+    }
+  }
+}

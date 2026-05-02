@@ -30,6 +30,7 @@ class JobServiceController extends GetxController {
   }
 
   /// Listen to all services in Firestore (for customer marketplace)
+  /// This provides the real-time backend link.
   void _listenToAllServices() {
     _firestore.collection('jobServices').snapshots().listen((snapshot) {
       allServices.value = snapshot.docs.map((doc) {
